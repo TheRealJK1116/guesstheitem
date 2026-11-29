@@ -45,3 +45,6 @@ Debug commands operate on the nearest station (within 64 blocks).
 | `/function guesstheitem:debug/random_item` | Ends the game on the nearest station, clears its board, and displays a random item. |
 | `/function guesstheitem:debug/set_item` | Ends the game on the nearest station, clears its board, and displays the item the player is holding in their mainhand. |
 | `/function guesstheitem:debug/set_item_start` | Like `debug/set_item` except it starts the game. |
+
+## Attribution
+This is a fork of [Guess the Item](https://github.com/blockerlocker/guesstheitem) by BlockerLocker. The upstream project declares no license, and this fork grants none; see [NOTICE.md](NOTICE.md).
