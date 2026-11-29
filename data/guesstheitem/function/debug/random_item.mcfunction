@@ -1,4 +1,5 @@
-function guesstheitem:end
-execute at @n[type=item_display,tag=guesstheitem] run fill ^7 ^7 ^ ^-8 ^-8 ^ air
+execute unless entity @n[type=item_display,tag=guesstheitem,scores={station_id=1..},distance=..64] run return run tellraw @s [{text:"No station found nearby.",color:red}]
 
-execute as @n[type=item_display,tag=guesstheitem] run function zzz:guesstheitem/item_display/random_item
+execute store result storage guesstheitem:temp args.id int 1 run scoreboard players get @n[type=item_display,tag=guesstheitem,scores={station_id=1..},distance=..64] station_id
+
+function zzz:guesstheitem/debug/random_item with storage guesstheitem:temp args

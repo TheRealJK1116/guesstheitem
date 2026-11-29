@@ -1,3 +1,3 @@
 setblock ~ ~ ~ bedrock strict
-playsound block.stone.place block @a ~ ~ ~ 0.25 0.5
+$playsound block.stone.place block @a[scores={station_id=$(id)}] ~ ~ ~ 0.25 0.5
 kill @s

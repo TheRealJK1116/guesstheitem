@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "Guess the hidden item by revealing one pixel at a time.",
+    "description": "Guess the hidden item by revealing one pixel at a time. Supports 2 players at once, each with their own station.",
     "min_format": 126,
     "max_format": 126
   }
